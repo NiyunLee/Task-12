@@ -40,7 +40,7 @@ demo/          Video demo
 
 VIDEO DEMO
 ----------
-See the demo/ folder. YouTube link (if applicable): ADD LINK HERE
+See the demo/ folder. 
 
 REFLECTION
 ----------
